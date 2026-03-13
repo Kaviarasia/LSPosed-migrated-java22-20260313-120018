@@ -220,3 +220,7 @@ androidComponents {
 evaluationDependsOn(":app")
 
 evaluationDependsOn(":daemon")
+
+dependencies {
+    add("testImplementation", "junit:junit:4.13.2")
+}

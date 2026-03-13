@@ -18,3 +18,7 @@ dependencies {
     compileOnly(libs.androidx.annotation)
     compileOnly(projects.hiddenapi.stubs)
 }
+
+dependencies {
+    add("testImplementation", "junit:junit:4.13.2")
+}
